@@ -1,0 +1,7 @@
+.git
+CI_CD_BACKEND
+**/node_modules
+**/dist
+**/.vite
+**/.env*
+npm-debug.log*

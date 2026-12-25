@@ -1,1 +1,12 @@
+name: CI_DEMO
+on: push
 
+jobs:
+  test:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: demo pipeline
+        run: echo "hello world"
+      - name: user info
+        run: echo "github user ${{github.actor}}"
+  
